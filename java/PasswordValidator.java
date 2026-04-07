@@ -47,6 +47,5 @@ public class PasswordValidator {
             }
         }
 
-        input.close();
     }
 }
